@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TB | Graphic | Design — Studio za grafički dizajn</title>
+  <meta name="description" content="Grafički dizajn, vizuelni identitet i sadržaj za društvene mreže. Logo dizajn, brending i social media dizajn za moderne biznise." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">TB<span class="dot">·</span>Studio</a>
+      <button class="nav__burger" id="burger" aria-label="Meni">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">O nama</a></li>
+        <li><a href="#portfolio">Radovi</a></li>
+        <li><a href="#services">Usluge</a></li>
+        <li><a href="#why">Prednosti</a></li>
+        <li><a href="#contact" class="nav__cta">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content reveal">
+      <p class="hero__eyebrow">designbytb.studio</p>
+      <h1 class="hero__title">
+        <span class="line">TB</span>
+        <span class="line serif-italic">Graphic</span>
+        <span class="line">Design</span>
+      </h1>
+      <p class="hero__sub">Grafički dizajn, vizuelni identitet<br>i sadržaj za društvene mreže</p>
+      <div class="hero__btns">
+        <a href="#portfolio" class="btn btn--primary">Pogledaj radove</a>
+        <a href="#contact" class="btn btn--ghost">Kontakt za saradnju</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Skroluj</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__frame">
+            <div class="about__monogram">TB</div>
+            <div class="about__tag">Est. 2022</div>
+          </div>
+        </div>
+        <div class="about__text reveal">
+          <p class="eyebrow">O studiju</p>
+          <h2 class="section-title">Dizajn koji<br><em>priča priču</em><br>tvog brenda</h2>
+          <p class="about__body">TB Studio je boutique grafički studio koji veruje da svaki brend zaslužuje vizuelni identitet koji odaje poverenje i pamti se. Radimo sa malim i srednjim biznisima, preduzetnicima i kreativcima — od ideje do gotovog vizuelnog sistema.</p>
+          <p class="about__body">Naša snaga leži u pažnji prema detalju: logotip koji stoji i posle deset godina, boje koje komuniciraju karakter, i sadržaj za Instagram koji prodaje ne rečima, već izgledom.</p>
+          <div class="about__pillars">
+            <div class="pillar">
+              <span class="pillar__num">120+</span>
+              <span class="pillar__label">projekata</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">3+</span>
+              <span class="pillar__label">godine iskustva</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">100%</span>
+              <span class="pillar__label">zadovoljnih klijenata</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2 class="section-title">Odabrani <em>radovi</em></h2>
+      </div>
+
+      <div class="portfolio__filters reveal">
+        <button class="filter active" data-filter="all">Sve</button>
+        <button class="filter" data-filter="logo">Logo dizajn</button>
+        <button class="filter" data-filter="brending">Brending</button>
+        <button class="filter" data-filter="social">Social media</button>
+        <button class="filter" data-filter="identity">Vizuelni identitet</button>
+      </div>
+
+      <div class="portfolio__grid">
+
+        <div class="pcard reveal" data-cat="logo identity">
+          <div class="pcard__img pcard__img--1">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Logo dizajn · Vizuelni identitet</span>
+              <h3 class="pcard__name">Iron District</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Iron District</h3>
+            <p>Fitnes studio — bold identitet koji komunicira snagu i disciplinu</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-cat="brending identity">
+          <div class="pcard__img pcard__img--2">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Brending · Vizuelni identitet</span>
+              <h3 class="pcard__name">Blanche Studio</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Blanche Studio</h3>
+            <p>Beauty studio — elegantan brending u neutral tonovima sa zlatnim akcentima</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-cat="logo brending">
+          <div class="pcard__img pcard__img--3">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Logo dizajn · Brending</span>
+              <h3 class="pcard__name">Vila Luna</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Vila Luna</h3>
+            <p>Luksuzni smeštaj — romantičan vizuelni identitet sa elegantnom tipografijom</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-cat="social identity">
+          <div class="pcard__img pcard__img--4">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Social media · Vizuelni identitet</span>
+              <h3 class="pcard__name">Nova Fit</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Nova Fit</h3>
+            <p>Fitnes brend — dinamičan dizajn za Instagram koji pokreće angažman</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-cat="logo">
+          <div class="pcard__img pcard__img--5">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Logo dizajn</span>
+              <h3 class="pcard__name">Atelier Maré</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Atelier Maré</h3>
+            <p>Modni studio — minimalistički logotip sa čistim linijama i karakterom</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal" data-cat="social brending">
+          <div class="pcard__img pcard__img--6">
+            <div class="pcard__overlay">
+              <span class="pcard__cat">Social media · Brending</span>
+              <h3 class="pcard__name">Bloom Bakery</h3>
+            </div>
+          </div>
+          <div class="pcard__info">
+            <h3>Bloom Bakery</h3>
+            <p>Pekara i slastičarna — topao i privlačan vizuelni identitet za Instagram</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="portfolio__more reveal">
+        <a href="https://www.instagram.com/designbytb.studio/" target="_blank" rel="noopener" class="btn btn--outline">
+          Pogledaj sve radove na Instagramu
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section section--dark" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow eyebrow--light">Usluge</p>
+        <h2 class="section-title section-title--light">Šta <em>nudimo</em></h2>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M24 12 L24 36 M12 24 L36 24" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Logo dizajn</h3>
+          <p class="scard__body">Originalan logotip koji predstavlja suštinu vašeg brenda — jedinstven, skalabilan i prilagodljiv svim medijima.</p>
+          <div class="scard__includes">
+            <span>3 koncepta</span>
+            <span>Sve formate</span>
+            <span>Brand guidelines</span>
+          </div>
+        </div>
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="2" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M8 20h32M20 8v32" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Brending paket</h3>
+          <p class="scard__body">Kompletan vizuelni sistem: logotip, paleta boja, tipografija, pattern i pravila primene za konzistentan identitet.</p>
+          <div class="scard__includes">
+            <span>Logo + boje</span>
+            <span>Tipografija</span>
+            <span>Brand book</span>
+          </div>
+        </div>
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="6" width="28" height="36" rx="3" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="24" cy="28" r="7" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="16" y="12" width="16" height="3" rx="1" fill="currentColor" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Dizajn za društvene mreže</h3>
+          <p class="scard__body">Vizueli za Instagram feed, story i reels — konzistentni, estetski i prilagođeni algoritmima koji donose doseg.</p>
+          <div class="scard__includes">
+            <span>Feed dizajn</span>
+            <span>Story template</span>
+            <span>Highlight cover</span>
+          </div>
+        </div>
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 38L24 10L40 38H8Z" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="24" cy="10" r="3" stroke="currentColor" stroke-width="1.2"/>
+              <line x1="16" y1="30" x2="32" y2="30" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Vizuelni identitet</h3>
+          <p class="scard__body">Od ideje do sistema — kompletna vizuelna strategija prilagođena vašoj industriji, ciljanoj publici i ambicijama brenda.</p>
+          <div class="scard__includes">
+            <span>Analiza tržišta</span>
+            <span>Moodboard</span>
+            <span>Pun sistem</span>
+          </div>
+        </div>
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="12" width="36" height="24" rx="2" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M14 20h20M14 28h12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Reklamni materijal</h3>
+          <p class="scard__body">Banneri, flajeri, roll-up, vizit karte i ostali promotivni materijali koji ostavljaju pravi utisak.</p>
+          <div class="scard__includes">
+            <span>Print ready</span>
+            <span>Digital format</span>
+            <span>Brzi rok</span>
+          </div>
+        </div>
+
+        <div class="scard reveal">
+          <div class="scard__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="24" cy="24" r="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="scard__title">Highlight Covers</h3>
+          <p class="scard__body">Dizajn ikonice za Instagram Highlight sekcije — konzistentne sa vašim brendom i vizuelno privlačne na profilu.</p>
+          <div class="scard__includes">
+            <span>10+ ikonica</span>
+            <span>Custom boje</span>
+            <span>PNG format</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="why section" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Prednosti</p>
+        <h2 class="section-title">Zašto izabrati <em>TB Studio</em></h2>
+      </div>
+
+      <div class="why__grid">
+        <div class="why-item reveal">
+          <div class="why-item__line"></div>
+          <h3 class="why-item__title">Moderan dizajn</h3>
+          <p class="why-item__body">Pratimo aktuelne trendove i prilagođavamo ih timelessnessу vašeg brenda. Dizajn koji danas izgleda dobro, dobro će izgledati i za pet godina.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__line"></div>
+          <h3 class="why-item__title">Brza komunikacija</h3>
+          <p class="why-item__body">Dostupni smo za pitanja i povratne informacije — bez čekanja. Svaki projekat ima jasne rokove i mi ih poštujemo.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__line"></div>
+          <h3 class="why-item__title">Dizajn prilagođen brendu</h3>
+          <p class="why-item__body">Ne radimo po šablonu. Svaki projekat počinjemo od razumevanja vašeg biznisa, vrednosti i ciljne publike.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__line"></div>
+          <h3 class="why-item__title">Instagram i biznis</h3>
+          <p class="why-item__body">Razumemo šta funkcioniše na digitalnim platformama. Naš dizajn ne samo da izgleda profesionalno — on i prodaje.</p>
+        </div>
+      </div>
+
+      <div class="why__testimonial reveal">
+        <blockquote>
+          <p>"TB Studio je transformisao naš vizuelni identitet. Od logotipa do Instagram profila — sve diše jednim brendom. Profesionalnost na najvišem nivou."</p>
+          <cite>— Marija K., vlasnica Blanche Studija</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section section--dark" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__left reveal">
+          <p class="eyebrow eyebrow--light">Kontakt</p>
+          <h2 class="section-title section-title--light">Počnimo<br><em>zajedno</em></h2>
+          <p class="contact__desc">Imate projekat? Pišite nam. Odgovaramo u roku od 24h i zajedno ćemo definisati kako da vaš brend izgleda onako kako zaslužuje.</p>
+
+          <div class="contact__social">
+            <a href="https://www.instagram.com/designbytb.studio/" target="_blank" rel="noopener" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              @designbytb.studio
+            </a>
+            <a href="https://www.instagram.com/direct/t/designbytb.studio" target="_blank" rel="noopener" class="btn btn--gold">
+              Pišite nam na Instagram DM
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form reveal">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Ime i prezime</label>
+              <input type="text" id="name" name="name" placeholder="Vaše ime" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email adresa</label>
+              <input type="email" id="email" name="email" placeholder="vas@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Usluga</label>
+              <select id="service" name="service">
+                <option value="">Izaberite uslugu</option>
+                <option>Logo dizajn</option>
+                <option>Brending paket</option>
+                <option>Dizajn za društvene mreže</option>
+                <option>Vizuelni identitet</option>
+                <option>Reklamni materijal</option>
+                <option>Highlight covers</option>
+                <option>Ostalo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Poruka</label>
+              <textarea id="message" name="message" rows="5" placeholder="Opišite vaš projekat..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Pošaljite poruku</button>
+            <div class="form-success" id="formSuccess">✓ Poruka je poslata. Javićemo se uskoro!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#hero" class="footer__logo">TB<span class="dot">·</span>Studio</a>
+        <p class="footer__copy">© 2025 designbytb.studio · Sva prava zadržana</p>
+        <a href="https://www.instagram.com/designbytb.studio/" target="_blank" rel="noopener" class="footer__ig">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
